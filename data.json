@@ -1,6 +1,6 @@
 {
   "seasonStart": "2025-10-21",
-  "asOf": "2026-11-28",
+  "asOf": "2026-11-29",
   "people": [
     {
       "name": "John",
@@ -14,7 +14,7 @@
         {
           "team": "Orlando Magic",
           "wl": "W",
-          "earned": 56
+          "earned": 57
         },
         {
           "team": "Sacramento Kings",
@@ -24,7 +24,7 @@
         {
           "team": "Milwaukee Bucks",
           "wl": "W",
-          "earned": 34
+          "earned": 35
         },
         {
           "team": "Chicago Bulls",
@@ -37,7 +37,7 @@
           "earned": 47
         }
       ],
-      "total": 353,
+      "total": 355,
       "series": [
         {
           "date": "2025-10-21",
@@ -272,8 +272,8 @@
           "total": 350
         },
         {
-          "date": "2026-11-28",
-          "total": 353
+          "date": "2026-11-29",
+          "total": 355
         }
       ]
     },
@@ -304,7 +304,7 @@
         {
           "team": "Indiana Pacers",
           "wl": "L",
-          "earned": 76
+          "earned": 77
         },
         {
           "team": "Toronto Raptors",
@@ -312,7 +312,7 @@
           "earned": 56
         }
       ],
-      "total": 337,
+      "total": 338,
       "series": [
         {
           "date": "2025-10-21",
@@ -547,8 +547,8 @@
           "total": 335
         },
         {
-          "date": "2026-11-28",
-          "total": 337
+          "date": "2026-11-29",
+          "total": 338
         }
       ]
     },
@@ -577,7 +577,7 @@
           "earned": 79
         },
         {
-          "team": "LA Clippers",
+          "team": "Los Angeles Clippers",
           "wl": "W",
           "earned": 46
         },
@@ -822,7 +822,7 @@
           "total": 393
         },
         {
-          "date": "2026-11-28",
+          "date": "2026-11-29",
           "total": 400
         }
       ]
@@ -834,12 +834,12 @@
         {
           "team": "Washington Wizards",
           "wl": "L",
-          "earned": 77
+          "earned": 78
         },
         {
           "team": "Houston Rockets",
           "wl": "W",
-          "earned": 68
+          "earned": 69
         },
         {
           "team": "Golden State Warriors",
@@ -862,7 +862,7 @@
           "earned": 37
         }
       ],
-      "total": 339,
+      "total": 341,
       "series": [
         {
           "date": "2025-10-21",
@@ -1097,8 +1097,8 @@
           "total": 336
         },
         {
-          "date": "2026-11-28",
-          "total": 339
+          "date": "2026-11-29",
+          "total": 341
         }
       ]
     },
@@ -1109,7 +1109,7 @@
         {
           "team": "Charlotte Hornets",
           "wl": "L",
-          "earned": 52
+          "earned": 53
         },
         {
           "team": "Cleveland Cavaliers",
@@ -1137,7 +1137,7 @@
           "earned": 40
         }
       ],
-      "total": 393,
+      "total": 394,
       "series": [
         {
           "date": "2025-10-21",
@@ -1372,11 +1372,11 @@
           "total": 388
         },
         {
-          "date": "2026-11-28",
-          "total": 393
+          "date": "2026-11-29",
+          "total": 394
         }
       ]
     }
   ],
-  "generatedAt": "2026-11-28T20:06:13.528Z"
+  "generatedAt": "2026-11-29T20:34:43.485Z"
 }
