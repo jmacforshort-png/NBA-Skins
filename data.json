@@ -1,6 +1,6 @@
 {
   "seasonStart": "2025-10-21",
-  "asOf": "2026-12-04",
+  "asOf": "2026-12-05",
   "people": [
     {
       "name": "John",
@@ -276,7 +276,7 @@
           "total": 359
         },
         {
-          "date": "2026-12-04",
+          "date": "2026-12-05",
           "total": 364
         }
       ]
@@ -555,7 +555,7 @@
           "total": 342
         },
         {
-          "date": "2026-12-04",
+          "date": "2026-12-05",
           "total": 343
         }
       ]
@@ -585,7 +585,7 @@
           "earned": 81
         },
         {
-          "team": "Los Angeles Clippers",
+          "team": "LA Clippers",
           "wl": "W",
           "earned": 47
         },
@@ -834,7 +834,7 @@
           "total": 406
         },
         {
-          "date": "2026-12-04",
+          "date": "2026-12-05",
           "total": 408
         }
       ]
@@ -866,7 +866,7 @@
         {
           "team": "Dallas Mavericks",
           "wl": "L",
-          "earned": 65
+          "earned": 66
         },
         {
           "team": "Boston Celtics",
@@ -874,7 +874,7 @@
           "earned": 38
         }
       ],
-      "total": 351,
+      "total": 352,
       "series": [
         {
           "date": "2025-10-21",
@@ -1113,8 +1113,8 @@
           "total": 348
         },
         {
-          "date": "2026-12-04",
-          "total": 351
+          "date": "2026-12-05",
+          "total": 352
         }
       ]
     },
@@ -1135,7 +1135,7 @@
         {
           "team": "San Antonio Spurs",
           "wl": "W",
-          "earned": 93
+          "earned": 94
         },
         {
           "team": "Minnesota Timberwolves",
@@ -1153,7 +1153,7 @@
           "earned": 40
         }
       ],
-      "total": 403,
+      "total": 404,
       "series": [
         {
           "date": "2025-10-21",
@@ -1392,11 +1392,11 @@
           "total": 398
         },
         {
-          "date": "2026-12-04",
-          "total": 403
+          "date": "2026-12-05",
+          "total": 404
         }
       ]
     }
   ],
-  "generatedAt": "2026-12-04T20:54:27.966Z"
+  "generatedAt": "2026-12-05T20:33:17.435Z"
 }
