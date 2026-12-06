@@ -1,6 +1,6 @@
 {
   "seasonStart": "2025-10-21",
-  "asOf": "2026-12-05",
+  "asOf": "2026-12-06",
   "people": [
     {
       "name": "John",
@@ -276,7 +276,7 @@
           "total": 359
         },
         {
-          "date": "2026-12-05",
+          "date": "2026-12-06",
           "total": 364
         }
       ]
@@ -303,7 +303,7 @@
         {
           "team": "Portland Trail Blazers",
           "wl": "L",
-          "earned": 51
+          "earned": 52
         },
         {
           "team": "Indiana Pacers",
@@ -316,7 +316,7 @@
           "earned": 57
         }
       ],
-      "total": 343,
+      "total": 344,
       "series": [
         {
           "date": "2025-10-21",
@@ -555,8 +555,8 @@
           "total": 342
         },
         {
-          "date": "2026-12-05",
-          "total": 343
+          "date": "2026-12-06",
+          "total": 344
         }
       ]
     },
@@ -585,7 +585,7 @@
           "earned": 81
         },
         {
-          "team": "LA Clippers",
+          "team": "Los Angeles Clippers",
           "wl": "W",
           "earned": 47
         },
@@ -834,7 +834,7 @@
           "total": 406
         },
         {
-          "date": "2026-12-05",
+          "date": "2026-12-06",
           "total": 408
         }
       ]
@@ -1113,7 +1113,7 @@
           "total": 348
         },
         {
-          "date": "2026-12-05",
+          "date": "2026-12-06",
           "total": 352
         }
       ]
@@ -1150,10 +1150,10 @@
         {
           "team": "Memphis Grizzlies",
           "wl": "W",
-          "earned": 40
+          "earned": 41
         }
       ],
-      "total": 404,
+      "total": 405,
       "series": [
         {
           "date": "2025-10-21",
@@ -1392,11 +1392,11 @@
           "total": 398
         },
         {
-          "date": "2026-12-05",
-          "total": 404
+          "date": "2026-12-06",
+          "total": 405
         }
       ]
     }
   ],
-  "generatedAt": "2026-12-05T20:33:17.435Z"
+  "generatedAt": "2026-12-06T20:34:48.807Z"
 }
