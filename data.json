@@ -29,15 +29,15 @@
         {
           "team": "Chicago Bulls",
           "wl": "L",
-          "earned": 64
+          "earned": 65
         },
         {
           "team": "Miami Heat",
           "wl": "L",
-          "earned": 47
+          "earned": 48
         }
       ],
-      "total": 366,
+      "total": 368,
       "series": [
         {
           "date": "2025-10-21",
@@ -277,7 +277,7 @@
         },
         {
           "date": "2026-12-08",
-          "total": 366
+          "total": 368
         }
       ]
     },
@@ -298,7 +298,7 @@
         {
           "team": "New Orleans Pelicans",
           "wl": "L",
-          "earned": 72
+          "earned": 73
         },
         {
           "team": "Portland Trail Blazers",
@@ -313,10 +313,10 @@
         {
           "team": "Toronto Raptors",
           "wl": "W",
-          "earned": 57
+          "earned": 58
         }
       ],
-      "total": 344,
+      "total": 346,
       "series": [
         {
           "date": "2025-10-21",
@@ -556,7 +556,7 @@
         },
         {
           "date": "2026-12-08",
-          "total": 344
+          "total": 346
         }
       ]
     },
@@ -585,7 +585,7 @@
           "earned": 81
         },
         {
-          "team": "LA Clippers",
+          "team": "Los Angeles Clippers",
           "wl": "W",
           "earned": 47
         },
@@ -856,7 +856,7 @@
         {
           "team": "Golden State Warriors",
           "wl": "W",
-          "earned": 49
+          "earned": 50
         },
         {
           "team": "Atlanta Hawks",
@@ -874,7 +874,7 @@
           "earned": 38
         }
       ],
-      "total": 353,
+      "total": 354,
       "series": [
         {
           "date": "2025-10-21",
@@ -1114,7 +1114,7 @@
         },
         {
           "date": "2026-12-08",
-          "total": 353
+          "total": 354
         }
       ]
     },
@@ -1125,7 +1125,7 @@
         {
           "team": "Charlotte Hornets",
           "wl": "L",
-          "earned": 54
+          "earned": 55
         },
         {
           "team": "Cleveland Cavaliers",
@@ -1153,7 +1153,7 @@
           "earned": 41
         }
       ],
-      "total": 407,
+      "total": 408,
       "series": [
         {
           "date": "2025-10-21",
@@ -1393,10 +1393,10 @@
         },
         {
           "date": "2026-12-08",
-          "total": 407
+          "total": 408
         }
       ]
     }
   ],
-  "generatedAt": "2026-12-08T02:03:29.385Z"
+  "generatedAt": "2026-12-08T23:36:47.292Z"
 }
