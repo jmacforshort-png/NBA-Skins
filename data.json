@@ -1,6 +1,6 @@
 {
   "seasonStart": "2025-10-21",
-  "asOf": "2026-12-11",
+  "asOf": "2026-12-12",
   "people": [
     {
       "name": "John",
@@ -280,7 +280,7 @@
           "total": 368
         },
         {
-          "date": "2026-12-11",
+          "date": "2026-12-12",
           "total": 368
         }
       ]
@@ -563,7 +563,7 @@
           "total": 346
         },
         {
-          "date": "2026-12-11",
+          "date": "2026-12-12",
           "total": 351
         }
       ]
@@ -593,7 +593,7 @@
           "earned": 82
         },
         {
-          "team": "Los Angeles Clippers",
+          "team": "LA Clippers",
           "wl": "W",
           "earned": 47
         },
@@ -846,7 +846,7 @@
           "total": 409
         },
         {
-          "date": "2026-12-11",
+          "date": "2026-12-12",
           "total": 412
         }
       ]
@@ -863,7 +863,7 @@
         {
           "team": "Houston Rockets",
           "wl": "W",
-          "earned": 72
+          "earned": 73
         },
         {
           "team": "Golden State Warriors",
@@ -886,7 +886,7 @@
           "earned": 38
         }
       ],
-      "total": 356,
+      "total": 357,
       "series": [
         {
           "date": "2025-10-21",
@@ -1129,8 +1129,8 @@
           "total": 355
         },
         {
-          "date": "2026-12-11",
-          "total": 356
+          "date": "2026-12-12",
+          "total": 357
         }
       ]
     },
@@ -1412,11 +1412,11 @@
           "total": 409
         },
         {
-          "date": "2026-12-11",
+          "date": "2026-12-12",
           "total": 410
         }
       ]
     }
   ],
-  "generatedAt": "2026-12-11T05:56:00.331Z"
+  "generatedAt": "2026-12-12T05:56:07.775Z"
 }
