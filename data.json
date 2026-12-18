@@ -1,6 +1,6 @@
 {
   "seasonStart": "2025-10-21",
-  "asOf": "2026-12-17",
+  "asOf": "2026-12-18",
   "people": [
     {
       "name": "John",
@@ -284,7 +284,7 @@
           "total": 374
         },
         {
-          "date": "2026-12-17",
+          "date": "2026-12-18",
           "total": 377
         }
       ]
@@ -316,7 +316,7 @@
         {
           "team": "Indiana Pacers",
           "wl": "L",
-          "earned": 78
+          "earned": 79
         },
         {
           "team": "Toronto Raptors",
@@ -324,7 +324,7 @@
           "earned": 59
         }
       ],
-      "total": 357,
+      "total": 358,
       "series": [
         {
           "date": "2025-10-21",
@@ -571,8 +571,8 @@
           "total": 355
         },
         {
-          "date": "2026-12-17",
-          "total": 357
+          "date": "2026-12-18",
+          "total": 358
         }
       ]
     },
@@ -601,17 +601,17 @@
           "earned": 82
         },
         {
-          "team": "LA Clippers",
+          "team": "Los Angeles Clippers",
           "wl": "W",
           "earned": 47
         },
         {
           "team": "Philadelphia 76ers",
           "wl": "W",
-          "earned": 68
+          "earned": 69
         }
       ],
-      "total": 417,
+      "total": 418,
       "series": [
         {
           "date": "2025-10-21",
@@ -858,8 +858,8 @@
           "total": 415
         },
         {
-          "date": "2026-12-17",
-          "total": 417
+          "date": "2026-12-18",
+          "total": 418
         }
       ]
     },
@@ -890,7 +890,7 @@
         {
           "team": "Dallas Mavericks",
           "wl": "L",
-          "earned": 66
+          "earned": 67
         },
         {
           "team": "Boston Celtics",
@@ -898,7 +898,7 @@
           "earned": 38
         }
       ],
-      "total": 363,
+      "total": 364,
       "series": [
         {
           "date": "2025-10-21",
@@ -1145,8 +1145,8 @@
           "total": 361
         },
         {
-          "date": "2026-12-17",
-          "total": 363
+          "date": "2026-12-18",
+          "total": 364
         }
       ]
     },
@@ -1432,11 +1432,11 @@
           "total": 417
         },
         {
-          "date": "2026-12-17",
+          "date": "2026-12-18",
           "total": 421
         }
       ]
     }
   ],
-  "generatedAt": "2026-12-17T17:59:08.738Z"
+  "generatedAt": "2026-12-18T17:47:09.049Z"
 }
