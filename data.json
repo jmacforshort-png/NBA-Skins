@@ -1,6 +1,6 @@
 {
   "seasonStart": "2025-10-21",
-  "asOf": "2026-12-27",
+  "asOf": "2026-12-28",
   "people": [
     {
       "name": "John",
@@ -14,12 +14,12 @@
         {
           "team": "Orlando Magic",
           "wl": "W",
-          "earned": 65
+          "earned": 66
         },
         {
           "team": "Sacramento Kings",
           "wl": "L",
-          "earned": 85
+          "earned": 86
         },
         {
           "team": "Milwaukee Bucks",
@@ -34,10 +34,10 @@
         {
           "team": "Miami Heat",
           "wl": "L",
-          "earned": 51
+          "earned": 52
         }
       ],
-      "total": 391,
+      "total": 394,
       "series": [
         {
           "date": "2025-10-21",
@@ -288,8 +288,8 @@
           "total": 385
         },
         {
-          "date": "2026-12-27",
-          "total": 391
+          "date": "2026-12-28",
+          "total": 394
         }
       ]
     },
@@ -300,7 +300,7 @@
         {
           "team": "Oklahoma City Thunder",
           "wl": "W",
-          "earned": 92
+          "earned": 93
         },
         {
           "team": "Denver Nuggets",
@@ -315,12 +315,12 @@
         {
           "team": "Portland Trail Blazers",
           "wl": "L",
-          "earned": 58
+          "earned": 59
         },
         {
           "team": "Indiana Pacers",
           "wl": "L",
-          "earned": 80
+          "earned": 81
         },
         {
           "team": "Toronto Raptors",
@@ -328,7 +328,7 @@
           "earned": 61
         }
       ],
-      "total": 372,
+      "total": 375,
       "series": [
         {
           "date": "2025-10-21",
@@ -579,8 +579,8 @@
           "total": 366
         },
         {
-          "date": "2026-12-27",
-          "total": 372
+          "date": "2026-12-28",
+          "total": 375
         }
       ]
     },
@@ -591,12 +591,12 @@
         {
           "team": "Brooklyn Nets",
           "wl": "L",
-          "earned": 81
+          "earned": 82
         },
         {
           "team": "New York Knicks",
           "wl": "W",
-          "earned": 85
+          "earned": 86
         },
         {
           "team": "Phoenix Suns",
@@ -606,20 +606,20 @@
         {
           "team": "Detroit Pistons",
           "wl": "W",
-          "earned": 85
+          "earned": 86
         },
         {
-          "team": "LA Clippers",
+          "team": "Los Angeles Clippers",
           "wl": "W",
           "earned": 48
         },
         {
           "team": "Philadelphia 76ers",
           "wl": "W",
-          "earned": 70
+          "earned": 71
         }
       ],
-      "total": 427,
+      "total": 431,
       "series": [
         {
           "date": "2025-10-21",
@@ -870,8 +870,8 @@
           "total": 421
         },
         {
-          "date": "2026-12-27",
-          "total": 427
+          "date": "2026-12-28",
+          "total": 431
         }
       ]
     },
@@ -882,7 +882,7 @@
         {
           "team": "Washington Wizards",
           "wl": "L",
-          "earned": 85
+          "earned": 86
         },
         {
           "team": "Houston Rockets",
@@ -892,12 +892,12 @@
         {
           "team": "Golden State Warriors",
           "wl": "W",
-          "earned": 53
+          "earned": 54
         },
         {
           "team": "Atlanta Hawks",
           "wl": "L",
-          "earned": 52
+          "earned": 53
         },
         {
           "team": "Dallas Mavericks",
@@ -910,7 +910,7 @@
           "earned": 38
         }
       ],
-      "total": 371,
+      "total": 374,
       "series": [
         {
           "date": "2025-10-21",
@@ -1161,8 +1161,8 @@
           "total": 368
         },
         {
-          "date": "2026-12-27",
-          "total": 371
+          "date": "2026-12-28",
+          "total": 374
         }
       ]
     },
@@ -1178,12 +1178,12 @@
         {
           "team": "Cleveland Cavaliers",
           "wl": "W",
-          "earned": 74
+          "earned": 75
         },
         {
           "team": "San Antonio Spurs",
           "wl": "W",
-          "earned": 102
+          "earned": 103
         },
         {
           "team": "Minnesota Timberwolves",
@@ -1193,7 +1193,7 @@
         {
           "team": "Los Angeles Lakers",
           "wl": "W",
-          "earned": 80
+          "earned": 81
         },
         {
           "team": "Memphis Grizzlies",
@@ -1201,7 +1201,7 @@
           "earned": 47
         }
       ],
-      "total": 436,
+      "total": 439,
       "series": [
         {
           "date": "2025-10-21",
@@ -1452,11 +1452,11 @@
           "total": 430
         },
         {
-          "date": "2026-12-27",
-          "total": 436
+          "date": "2026-12-28",
+          "total": 439
         }
       ]
     }
   ],
-  "generatedAt": "2026-12-27T18:07:55.090Z"
+  "generatedAt": "2026-12-28T22:32:31.416Z"
 }
