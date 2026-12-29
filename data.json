@@ -1,6 +1,6 @@
 {
   "seasonStart": "2025-10-21",
-  "asOf": "2026-12-28",
+  "asOf": "2026-12-29",
   "people": [
     {
       "name": "John",
@@ -288,7 +288,7 @@
           "total": 385
         },
         {
-          "date": "2026-12-28",
+          "date": "2026-12-29",
           "total": 394
         }
       ]
@@ -310,7 +310,7 @@
         {
           "team": "New Orleans Pelicans",
           "wl": "L",
-          "earned": 81
+          "earned": 82
         },
         {
           "team": "Portland Trail Blazers",
@@ -325,10 +325,10 @@
         {
           "team": "Toronto Raptors",
           "wl": "W",
-          "earned": 61
+          "earned": 62
         }
       ],
-      "total": 375,
+      "total": 377,
       "series": [
         {
           "date": "2025-10-21",
@@ -579,8 +579,8 @@
           "total": 366
         },
         {
-          "date": "2026-12-28",
-          "total": 375
+          "date": "2026-12-29",
+          "total": 377
         }
       ]
     },
@@ -609,7 +609,7 @@
           "earned": 86
         },
         {
-          "team": "Los Angeles Clippers",
+          "team": "LA Clippers",
           "wl": "W",
           "earned": 48
         },
@@ -870,7 +870,7 @@
           "total": 421
         },
         {
-          "date": "2026-12-28",
+          "date": "2026-12-29",
           "total": 431
         }
       ]
@@ -1161,7 +1161,7 @@
           "total": 368
         },
         {
-          "date": "2026-12-28",
+          "date": "2026-12-29",
           "total": 374
         }
       ]
@@ -1188,7 +1188,7 @@
         {
           "team": "Minnesota Timberwolves",
           "wl": "W",
-          "earned": 76
+          "earned": 77
         },
         {
           "team": "Los Angeles Lakers",
@@ -1201,7 +1201,7 @@
           "earned": 47
         }
       ],
-      "total": 439,
+      "total": 440,
       "series": [
         {
           "date": "2025-10-21",
@@ -1452,11 +1452,11 @@
           "total": 430
         },
         {
-          "date": "2026-12-28",
-          "total": 439
+          "date": "2026-12-29",
+          "total": 440
         }
       ]
     }
   ],
-  "generatedAt": "2026-12-28T22:32:31.416Z"
+  "generatedAt": "2026-12-29T20:01:54.002Z"
 }
