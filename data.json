@@ -1,6 +1,6 @@
 {
   "seasonStart": "2025-10-21",
-  "asOf": "2027-01-01",
+  "asOf": "2027-01-02",
   "people": [
     {
       "name": "John",
@@ -9,7 +9,7 @@
         {
           "team": "Utah Jazz",
           "wl": "L",
-          "earned": 85
+          "earned": 86
         },
         {
           "team": "Orlando Magic",
@@ -37,7 +37,7 @@
           "earned": 54
         }
       ],
-      "total": 402,
+      "total": 403,
       "series": [
         {
           "date": "2025-10-21",
@@ -292,8 +292,8 @@
           "total": 397
         },
         {
-          "date": "2027-01-01",
-          "total": 402
+          "date": "2027-01-02",
+          "total": 403
         }
       ]
     },
@@ -329,10 +329,10 @@
         {
           "team": "Toronto Raptors",
           "wl": "W",
-          "earned": 63
+          "earned": 64
         }
       ],
-      "total": 383,
+      "total": 384,
       "series": [
         {
           "date": "2025-10-21",
@@ -587,8 +587,8 @@
           "total": 378
         },
         {
-          "date": "2027-01-01",
-          "total": 383
+          "date": "2027-01-02",
+          "total": 384
         }
       ]
     },
@@ -614,20 +614,20 @@
         {
           "team": "Detroit Pistons",
           "wl": "W",
-          "earned": 87
+          "earned": 88
         },
         {
-          "team": "Los Angeles Clippers",
+          "team": "LA Clippers",
           "wl": "W",
           "earned": 48
         },
         {
           "team": "Philadelphia 76ers",
           "wl": "W",
-          "earned": 72
+          "earned": 73
         }
       ],
-      "total": 435,
+      "total": 437,
       "series": [
         {
           "date": "2025-10-21",
@@ -882,8 +882,8 @@
           "total": 433
         },
         {
-          "date": "2027-01-01",
-          "total": 435
+          "date": "2027-01-02",
+          "total": 437
         }
       ]
     },
@@ -894,7 +894,7 @@
         {
           "team": "Washington Wizards",
           "wl": "L",
-          "earned": 87
+          "earned": 88
         },
         {
           "team": "Houston Rockets",
@@ -922,7 +922,7 @@
           "earned": 38
         }
       ],
-      "total": 376,
+      "total": 377,
       "series": [
         {
           "date": "2025-10-21",
@@ -1177,8 +1177,8 @@
           "total": 374
         },
         {
-          "date": "2027-01-01",
-          "total": 376
+          "date": "2027-01-02",
+          "total": 377
         }
       ]
     },
@@ -1199,7 +1199,7 @@
         {
           "team": "San Antonio Spurs",
           "wl": "W",
-          "earned": 105
+          "earned": 106
         },
         {
           "team": "Minnesota Timberwolves",
@@ -1217,7 +1217,7 @@
           "earned": 47
         }
       ],
-      "total": 446,
+      "total": 447,
       "series": [
         {
           "date": "2025-10-21",
@@ -1472,11 +1472,11 @@
           "total": 442
         },
         {
-          "date": "2027-01-01",
-          "total": 446
+          "date": "2027-01-02",
+          "total": 447
         }
       ]
     }
   ],
-  "generatedAt": "2027-01-01T19:56:26.314Z"
+  "generatedAt": "2027-01-02T18:27:16.418Z"
 }
